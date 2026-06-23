@@ -1,0 +1,23 @@
+{
+    "jobtitle_exclude": [
+        "maschinenbau", "Haustechnik", "Gebäudeautomation", "Gebäudetechnik", "Elektrotechnik",
+        "Sanitär", "Bauingenieur", "Lüftung", "techniker", "Messeleiter", "brandschutz", "HLK",
+        "SPS", "elektronik", "wasser", "behandlung", "hauswart", "leitung", "kunden", "sales", "Jurist", "EFZ",
+        "voltage", "application-engineer", "Fassade", "SAP", "4HANA", "Embedded", "microcontroller", "mechanics",
+
+        "qualität", "quality", "incident", "support", "commerce",
+
+        "Fullstack", "full stack", "full-stack", "frontend", "front end", "front-end", "C#", ".net",
+        "java", "kotlin", "react", "angular",
+
+        "junior", "internship", "trainee", "praktikant", "laborant", "student", "intern ", "application engineer",
+        "architect"
+    ],
+    "company_exclude": [
+        "Consult & Pepper AG", "yellowshark AG", "bruederlinpartner GmbH", "Work4you AG",
+        "myitjob GmbH", "Gi Group", "Universal-Job AG", "Adecco", "Veriset AG", "FINNOFLEET", "INP Schweiz AG",
+        "RM Group AG", "E3 HLK AG", "AXA Versicherungen AG", "Evergreen Human Resources AG", "HAYS",
+        "Coni & Partner AG", "G&L Partner AG", "punkt personal AG", "Vontobel", "Thomson Reuters",
+        "Excellent Personaldienstleistungen AG", "recruit", "manpower"
+    ]
+}

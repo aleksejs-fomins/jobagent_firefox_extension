@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "JobAgent Filter",
+  "version": "1.0.0",
+  "description": "Hide irrelevant jobs on jobagent.ch based on keyword exclusions.",
+  "permissions": [
+    "tabs"
+  ],
+  "host_permissions": [
+    "*://www.jobagent.ch/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.jobagent.ch/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "config.json"
+      ],
+      "matches": [
+        "*://www.jobagent.ch/*"
+      ]
+    }
+  ],
+  "action": {
+    "default_title": "JobAgent Filter",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/filter.svg",
+      "32": "icons/filter.svg"
+    }
+  },
+  "icons": {
+    "16": "icons/filter.svg",
+    "32": "icons/filter.svg",
+    "48": "icons/filter.svg",
+    "96": "icons/filter.svg"
+  }
+}

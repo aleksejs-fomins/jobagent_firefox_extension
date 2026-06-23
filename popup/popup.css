@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.popup {
+  width: 250px;
+  padding: 10px;
+}
+
+.title {
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+button {
+  flex: 1;
+  border: 1px solid #bbb;
+  background: #f3f3f3;
+  padding: 6px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e8e8e8;
+}
+
+.status,
+.stats {
+  margin: 4px 0 0;
+  font-size: 12px;
+}
+
+.status {
+  color: #555;
+}
